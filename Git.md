@@ -1,9 +1,11 @@
 ## Gitインストール
 ```
 yum -y remove git
-yum -y install https://repo.ius.io/ius-release-el7.rpm
-yum -y install git2u yum-utils
-yum-config-manager --disable ius
+yum install https://repo.ius.io/ius-release-el7.rpm https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm
+yum install http://mirror.centos.org/centos/7/os/x86_64/Packages/libsecret-0.18.6-1.el7.x86_64.rpm
+yum install emacs-filesystem
+yum install pcre2
+yum install git --enablerepo=ius --disablerepo=base,epel,extras,updates
 
 git --version
 ```
