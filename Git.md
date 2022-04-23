@@ -15,3 +15,9 @@ git --version
 cd ~/.ssh
 ssh-keygen -t rsa -C "xxxx"
 ```
+
+## git configの設定追加
+```
+git config user.email "e-mail"
+git config user.name "アカウント"
+```
