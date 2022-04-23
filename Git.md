@@ -9,3 +9,9 @@ yum install git --enablerepo=ius --disablerepo=base,epel,extras,updates
 
 git --version
 ```
+
+## リポジトリ用SSH-KEY作成
+```
+cd ~/.ssh
+ssh-keygen -t rsa -C "xxxx"
+```
