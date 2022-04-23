@@ -1,8 +1,9 @@
 ## Vimインストール
 ```
 yum install vim-enhanced
-vim .vimrc
 ```
+
+## .vimrc
 ```
 " setting
 "文字コードをUFT-8に設定
