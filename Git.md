@@ -6,7 +6,7 @@ yum install http://mirror.centos.org/centos/7/os/x86_64/Packages/libsecret-0.18.
 yum install emacs-filesystem
 yum install pcre2
 yum install git --enablerepo=ius --disablerepo=
-[新しい圧縮された (ZIP) フォルダー.zip](https://github.com/tamatora/centos-initial-setting/files/10593766/ZIP.zip)
+
 base,epel,extras,updates
 
 git --version
